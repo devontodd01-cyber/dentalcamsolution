@@ -1,0 +1,25 @@
+# Dental CAM Solution
+
+> Dental CAM Solution (Calgary, Alberta) sells and supports DS CAM V5 dental CAM software by Dental Softworks across Canada, the USA and Mexico, plus milling tools through AS Dental Tool.
+
+## Pages
+- [DS CAM Software](https://www.dentalcamsolution.com/software): features, trial kit and licensing
+- [FAQ](https://www.dentalcamsolution.com/faq): supported mills, exocad and 3Shape, trial, pricing, support
+- [Videos](https://www.dentalcamsolution.com/videos): DS CAM and exocad workflow videos
+- [Manuals](https://www.dentalcamsolution.com/manuals): DS CAM V5.4 user manual chapters
+- [Milling Tools](https://www.dentalcamsolution.com/tooling): burs for Roland DWX and imes-icore
+- [About](https://www.dentalcamsolution.com/about) and [Contact](https://www.dentalcamsolution.com/contact)
+
+## Key facts
+- Which milling machines does DS CAM V5 work with? DS CAM V5 supports a wide range of dental mills, including Roland DGSHAPE DWX, imes-icore, Ivoclar, Aidite, Amann Girrbach, VHF, Wieland Zenotec, Arum, Roboice, Yenadent, Datron and more. See the full list of supported machines on the Dental Softworks website, or contact us to confirm your model.
+- Does DS CAM V5 work with exocad and 3Shape? Yes, DS CAM V5 works with designs from both exocad and 3Shape. For complete dentures designed in exocad, you need the Ivoclar libraries, which you buy through your exocad representative.
+- How does the DS CAM trial kit work? The trial kit gives you 60 days with DS CAM V5. It costs $675 CAD and includes the licence dongle and 10 precision milling burs, shipped to your lab. The $675 is credited toward your full licence.
+- How much does a DS CAM V5 licence cost? A DS CAM V5 licence for a chairside mill is $8,600 CAD. For lab mills, contact us for a quote. Licences are perpetual, billed in Canadian dollars, with no annual maintenance fee.
+- What is included with a DS CAM V5 licence? Your licence includes the licence dongle shipped to you, training, and the post-processor for your first milling machine.
+- Can one licence run more than one milling machine? Yes, one licence can run up to 64 milling machines. Adding another machine of the same model costs nothing extra. A different brand or model needs its own post-processor.
+- Is the licence tied to one computer? Each licence comes with one dongle, which works as the key to the software. You can move the dongle to any computer that has DS CAM installed.
+- Where do you sell and support DS CAM V5? Dental CAM Solution is based in Calgary, Alberta, and sells and supports DS CAM V5 across Canada, the USA and Mexico. Our support is backed by hands-on dental milling machine service experience.
+- What is the oversized denture workflow? It is a two-step Ivotion process: the tooth arch and the base are milled separately from different discs, bonded, then finish-milled into a complete denture. The oversized workflow is currently available on Roland mills.
+- Do I need Ivotion discs for oversized dentures? Ivotion discs are recommended, and other PMMA and denture discs can also be used.
+- What are the system requirements for DS CAM V5? System requirements are listed in chapter 10 of the DS CAM V5.4 user manual, linked from our Manuals page.
+- Where can I buy milling burs for DS CAM? Precision carbide and DLC-coated burs for Roland DWX and imes-icore mills are available through our tooling partner, AS Dental Tool.
